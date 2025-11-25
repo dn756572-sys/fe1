@@ -1,0 +1,115 @@
+.alert-message {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-3);
+  padding: var(--spacing-4);
+  border-radius: var(--radius-lg);
+  border: 1px solid;
+  animation: slideIn 0.3s ease-out;
+}
+
+.alert-message--success {
+  background: var(--success);
+  border-color: var(--success);
+  color: white;
+}
+
+.alert-message--error {
+  background: var(--error);
+  border-color: var(--error);
+  color: white;
+}
+
+.alert-message--warning {
+  background: var(--warning);
+  border-color: var(--warning);
+  color: white;
+}
+
+.alert-message--info {
+  background: var(--info);
+  border-color: var(--info);
+  color: white;
+}
+
+.alert-message__icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.alert-message__content {
+  flex: 1;
+  min-width: 0;
+}
+
+.alert-message__title {
+  font-weight: 600;
+  margin: 0 0 var(--spacing-1) 0;
+  font-size: var(--font-size-base);
+}
+
+.alert-message__message {
+  margin: 0;
+  line-height: 1.5;
+  font-size: var(--font-size-sm);
+}
+
+.alert-message__close-btn {
+  flex-shrink: 0;
+  background: none;
+  border: none;
+  color: currentColor;
+  cursor: pointer;
+  padding: var(--spacing-1);
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-fast);
+  opacity: 0.8;
+}
+
+.alert-message__close-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  opacity: 1;
+}
+
+/* Outline variant */
+.alert-message--outline {
+  background: white;
+}
+
+.alert-message--outline.alert-message--success {
+  color: var(--success);
+  border-color: var(--success);
+}
+
+.alert-message--outline.alert-message--error {
+  color: var(--error);
+  border-color: var(--error);
+}
+
+.alert-message--outline.alert-message--warning {
+  color: var(--warning);
+  border-color: var(--warning);
+}
+
+.alert-message--outline.alert-message--info {
+  color: var(--info);
+  border-color: var(--info);
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .alert-message {
+    padding: var(--spacing-3);
+  }
+}

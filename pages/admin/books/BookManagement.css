@@ -1,0 +1,214 @@
+.book-management {
+  padding: var(--spacing-6);
+}
+
+.book-management__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--spacing-6);
+  gap: var(--spacing-4);
+}
+
+.book-management__title-section h1 {
+  font-size: var(--font-size-3xl);
+  font-weight: 800;
+  color: var(--gray-900);
+  margin-bottom: var(--spacing-2);
+}
+
+.book-management__title-section p {
+  color: var(--gray-600);
+  font-size: var(--font-size-lg);
+}
+
+.book-management__actions-header {
+  display: flex;
+  gap: var(--spacing-3);
+  align-items: center;
+}
+
+.book-management__header-actions {
+  display: flex;
+  gap: var(--spacing-2);
+}
+
+.book-management__toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-4);
+  padding: var(--spacing-4);
+  background: white;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  gap: var(--spacing-4);
+}
+
+.book-management__search {
+  flex: 1;
+  max-width: 400px;
+}
+
+.book-management__filters {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-4);
+}
+
+.book-management__bulk-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-3);
+  padding: var(--spacing-2) var(--spacing-4);
+  background: var(--primary-50);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--primary-200);
+}
+
+.book-management__bulk-actions span {
+  font-weight: 600;
+  color: var(--primary-700);
+  margin-right: var(--spacing-2);
+}
+
+.book-management__table {
+  background: white;
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.book-management__title-cell {
+  min-width: 200px;
+}
+
+.book-management__title {
+  font-weight: 600;
+  color: var(--gray-900);
+  margin-bottom: var(--spacing-1);
+}
+
+.book-management__author {
+  font-size: var(--font-size-sm);
+  color: var(--gray-600);
+}
+
+.book-management__stock {
+  font-weight: 600;
+  padding: var(--spacing-1) var(--spacing-2);
+  border-radius: var(--radius-full);
+  text-align: center;
+  display: inline-block;
+  min-width: 40px;
+}
+
+.book-management__stock--high {
+  background: var(--success);
+  color: white;
+}
+
+.book-management__stock--low {
+  background: var(--warning);
+  color: white;
+}
+
+.book-management__stock--out {
+  background: var(--error);
+  color: white;
+}
+
+.book-management__status {
+  padding: var(--spacing-1) var(--spacing-3);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+}
+
+.book-management__status--active {
+  background: var(--success);
+  color: white;
+}
+
+.book-management__status--out_of_stock {
+  background: var(--warning);
+  color: white;
+}
+
+.book-management__status--inactive {
+  background: var(--gray-400);
+  color: white;
+}
+
+.book-management__actions {
+  display: flex;
+  gap: var(--spacing-2);
+  justify-content: center;
+}
+
+.book-management__action-btn {
+  background: none;
+  border: none;
+  padding: var(--spacing-2);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.book-management__action-btn--edit {
+  color: var(--primary-600);
+}
+
+.book-management__action-btn--edit:hover {
+  background: var(--primary-50);
+}
+
+.book-management__action-btn--delete {
+  color: var(--error);
+}
+
+.book-management__action-btn--delete:hover {
+  background: var(--error);
+  color: white;
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .book-management {
+    padding: var(--spacing-4);
+  }
+
+  .book-management__header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .book-management__actions-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .book-management__header-actions {
+    justify-content: space-between;
+  }
+
+  .book-management__toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .book-management__search {
+    max-width: none;
+  }
+
+  .book-management__filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .book-management__bulk-actions {
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+  }
+}

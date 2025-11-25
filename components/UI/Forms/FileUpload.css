@@ -1,0 +1,145 @@
+.file-upload {
+  width: 100%;
+}
+
+.file-upload__label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.required {
+  color: #ef4444;
+  margin-left: 4px;
+}
+
+.file-upload__dropzone {
+  border: 2px dashed #d1d5db;
+  border-radius: 8px;
+  padding: 32px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: #fafafa;
+}
+
+.file-upload__dropzone:hover:not(.file-upload__dropzone--disabled) {
+  border-color: #3b82f6;
+  background: #f0f9ff;
+}
+
+.file-upload__dropzone--active {
+  border-color: #3b82f6;
+  background: #dbeafe;
+}
+
+.file-upload__dropzone--error {
+  border-color: #ef4444;
+  background: #fef2f2;
+}
+
+.file-upload__dropzone--disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.file-upload__input {
+  display: none;
+}
+
+.file-upload__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: #6b7280;
+}
+
+.file-upload__text p {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+}
+
+.file-upload__text span {
+  color: #3b82f6;
+  font-weight: 500;
+}
+
+.file-upload__text small {
+  display: block;
+  font-size: 12px;
+  color: #9ca3af;
+  margin-bottom: 2px;
+}
+
+.file-upload__previews {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.file-upload__preview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  background: white;
+}
+
+.file-upload__preview-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.file-upload__preview-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.file-upload__preview-name {
+  font-weight: 500;
+  color: #374151;
+  font-size: 14px;
+}
+
+.file-upload__preview-size {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.file-upload__remove {
+  padding: 4px;
+  border: none;
+  background: none;
+  border-radius: 4px;
+  cursor: pointer;
+  color: #6b7280;
+  transition: all 0.2s;
+}
+
+.file-upload__remove:hover:not(:disabled) {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.file-upload__remove:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.file-upload__error {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #dc2626;
+}
+
+.file-upload__helper {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #6b7280;
+}

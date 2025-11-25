@@ -1,0 +1,117 @@
+.data-table {
+  width: 100%;
+  background: white;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.data-table__table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.data-table__header {
+  background: var(--gray-50);
+  border-bottom: 1px solid var(--gray-200);
+}
+
+.data-table__column-header {
+  padding: var(--spacing-4);
+  text-align: left;
+  font-weight: 600;
+  color: var(--gray-700);
+  font-size: var(--font-size-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.data-table__column-header--sortable {
+  cursor: pointer;
+  user-select: none;
+  transition: background-color var(--transition-fast);
+}
+
+.data-table__column-header--sortable:hover {
+  background: var(--gray-100);
+}
+
+.data-table__header-content {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+.data-table__sort-icon {
+  display: flex;
+  flex-direction: column;
+  color: var(--gray-500);
+}
+
+.data-table__select-column,
+.data-table__select-cell {
+  width: 50px;
+  text-align: center;
+  padding: var(--spacing-4);
+}
+
+.data-table__body {
+  background: white;
+}
+
+.data-table__row {
+  border-bottom: 1px solid var(--gray-200);
+  transition: all var(--transition-fast);
+}
+
+.data-table__row:last-child {
+  border-bottom: none;
+}
+
+.data-table__row--clickable {
+  cursor: pointer;
+}
+
+.data-table__row--clickable:hover {
+  background: var(--gray-50);
+}
+
+.data-table__row--selected {
+  background: var(--primary-50);
+}
+
+.data-table__cell {
+  padding: var(--spacing-4);
+  color: var(--gray-700);
+  font-size: var(--font-size-sm);
+}
+
+.data-table__empty {
+  padding: var(--spacing-12);
+  text-align: center;
+  color: var(--gray-500);
+  font-style: italic;
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .data-table {
+    font-size: var(--font-size-xs);
+  }
+
+  .data-table__column-header {
+    padding: var(--spacing-3);
+    font-size: var(--font-size-xs);
+  }
+
+  .data-table__cell {
+    padding: var(--spacing-3);
+    font-size: var(--font-size-xs);
+  }
+
+  .data-table__select-column,
+  .data-table__select-cell {
+    width: 40px;
+    padding: var(--spacing-3);
+  }
+}

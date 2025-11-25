@@ -1,0 +1,149 @@
+.test-connection-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Inter', sans-serif;
+}
+
+.test-connection-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.test-connection-header h2 {
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.test-connection-header p {
+  color: #7f8c8d;
+  font-size: 1.1rem;
+}
+
+.test-connection-actions {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.test-button {
+  padding: 12px 24px;
+  font-size: 1.1rem;
+}
+
+.test-loading {
+  text-align: center;
+  padding: 2rem;
+}
+
+.test-results {
+  margin-top: 2rem;
+}
+
+.test-summary {
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.test-summary.success {
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+}
+
+.test-summary.error {
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+}
+
+.test-summary h3 {
+  margin: 0;
+  color: #155724;
+}
+
+.test-summary.error h3 {
+  color: #721c24;
+}
+
+.test-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.test-step {
+  padding: 1rem;
+  border-radius: 6px;
+  border-left: 4px solid #6c757d;
+}
+
+.test-step.success {
+  background-color: #f8fff9;
+  border-left-color: #28a745;
+}
+
+.test-step.error {
+  background-color: #fff5f5;
+  border-left-color: #dc3545;
+}
+
+.test-step h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+}
+
+.test-step p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.test-data {
+  background-color: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.test-data h4 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+.data-section {
+  margin-bottom: 1.5rem;
+}
+
+.data-section h5 {
+  margin-bottom: 0.5rem;
+  color: #34495e;
+}
+
+.data-grid {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.data-item {
+  padding: 0.5rem;
+  background: white;
+  border-radius: 4px;
+  border: 1px solid #e9ecef;
+}
+
+.success-message {
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .test-connection-container {
+    padding: 1rem;
+  }
+  
+  .test-steps {
+    gap: 0.5rem;
+  }
+}
